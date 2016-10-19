@@ -83,8 +83,9 @@ Free text
 
 ### Have You Ever Been To A User Group Meeting And
 
-[] Felt unwelcome?
-[] Been uncomfortable in the environment?
+[ ] Felt unwelcome?
+
+[ ] Been uncomfortable in the environment?
 
 ### If Yes To Any Of The Previous, Could You Explain What Happened?
 
