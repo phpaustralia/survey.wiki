@@ -90,3 +90,7 @@ Free text
 ### If Yes To Any Of The Previous, Could You Explain What Happened?
 
 Free text
+
+# Feedback to be incorporated
+
+Might be interesting to add a question about whether people attend meetups solo vs with colleagues/friends. Women may feel uncomfortable attending events where they don’t know people / have no one to go with.
